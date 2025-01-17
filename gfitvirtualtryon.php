@@ -3,7 +3,7 @@
  * Plugin Name:       GFit Virtual Tryon
  * Plugin URI:        https://gvirtualtryon.gvtechnolab.in
  * Description:       GFit Virtual Tryon plugin allows your customer to virtually experience your product by using the camera on customer's device.
- * Version:           1.0.0
+ * Version:           1.2.0
  * Author:            GV Technolab
  * Author URI:        https://gvtechnolab.in
  * License:           GPL-2.0+

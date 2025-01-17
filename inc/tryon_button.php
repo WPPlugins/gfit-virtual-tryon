@@ -42,6 +42,7 @@ function gvtryon_popup_callback_primary()
 								</div>
 							</li>
 						</ul>
+						<span class="viewFramelistButton"></span>
 					</div>
 					<div id="gvtryon_vid_container">
 						<video id="gvtryon_video" autoplay playsinline></video>

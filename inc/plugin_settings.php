@@ -48,24 +48,30 @@ class GVTRYON_PLUGIN_SETTINGS
     {
         // $this->options = get_option('gvtryon_setting');
         ?>
-        <div class="gvtryon-wrapper">
-            <div class="gvtryon-header">
-                <h2><?php echo __('GFit Virtual Tryon', 'gfit-virtual-tryon'); ?></h2>
-                <a target="_blank" href="https://gvtechnolab.in"><img src="<?php echo esc_url(GVTRYON_PLUGIN_URL); ?>/assets/img/GV-Technolab.png" alt="Gv Technolab"></a>
+        <div class="gvtryon-admin-wrap">
+            <!-- Header Bar -->
+            <div class="gvtryon-admin-header">
+                <h2><?php echo esc_html__('GFit Virtual Tryon', 'gfit-virtual-tryon'); ?></h2>
+                <a target="_blank" rel="noopener noreferrer" href="https://gvtechnolab.in">
+                    <img src="<?php echo esc_url(GVTRYON_PLUGIN_URL); ?>assets/img/GV-Technolab.png" alt="<?php echo esc_attr__('Gv Technolab', 'gfit-virtual-tryon'); ?>" />
+                </a>
             </div>
-            <div class="gvtryon-content">
+
+            <!-- Main Content Area -->
+            <div class="gvtryon-admin-body">
                 <form method="post" action="options.php">
                     <?php
                     settings_fields('gvtryon_plugin_setting_group');
                     do_settings_sections('gvtryon_plugin_setting');
-                    // submit_button("");
-                    include_once(GVTRYON_PLUGIN_PATH . '/inc/plugin_information.php');
+                    include_once GVTRYON_PLUGIN_PATH . '/inc/plugin_information.php';
                     ?>
                 </form>
             </div>
-            <div class="gvtryon-footer">
-                <h3>GFit Virtual Tryon</h3>
-                <div>Developed By: <a target="_blank" href="https://gvtechnolab.in">Gv Technolab</a></div>
+
+            <!-- Footer -->
+            <div class="gvtryon-admin-footer">
+                <h3><?php echo esc_html__('GFit Virtual Tryon', 'gfit-virtual-tryon'); ?></h3>
+                <div><?php echo esc_html__('Developed By:', 'gfit-virtual-tryon'); ?> <a target="_blank" rel="noopener noreferrer" href="https://gvtechnolab.in"><?php echo esc_html__('Gv Technolab', 'gfit-virtual-tryon'); ?></a></div>
             </div>
         </div>
         <?php

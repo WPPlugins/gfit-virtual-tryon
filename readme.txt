@@ -1,12 +1,12 @@
 === GFit Virtual Tryon ===
 Contributors: girirajsinh
 Tags: GFit, virtual tryon, virtual products view, woocommerce product
-Requires at least: 5.0 or higher
+Requires at least: 5.0
 Tested up to: 7.1
 Requires PHP: 7.2
-Stable tag: 1.3.0
-License: GPLv3
-License URI: https://www.gnu.org/licenses/gpl-3.0.html
+Stable tag: 1.3.1
+License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 The GFit Virtual Tryon plugin allows your customer to virtually experience your product by using the camera on the customer\'s device.
 
@@ -61,11 +61,11 @@ Customizing GFit Virtual Tryon to match your website's branding and design is ea
 
 == Frequently Asked Questions ==
 
-Visit our [FAQ page](https://gvirtualtryon.gvtechnolab.in/faq) to find answers to common questions and troubleshoot issues.
+Visit our [FAQ page](https://gvtechnolab.in) to find answers to common questions and troubleshoot issues.
 
 == Support ==
 
-If you encounter any issues or need assistance with the GFit Virtual Tryon Plugin, please reach out to our dedicated support team at [contact@gvtechnolab.in](mailto:contact@gvtechnolab.in) or visit our [support page](https://gvirtualtryon.gvtechnolab.in/support).
+If you encounter any issues or need assistance with the GFit Virtual Tryon Plugin, please reach out to our dedicated support team at [contact@gvtechnolab.in](mailto:contact@gvtechnolab.in) or visit our [support page](https://gvtechnolab.in/gfit-virtual-tryon).
 
 If you require assistance with customizations or wish to hire a developer, 
 please feel free to contact me via email at [contact@gvtechnolab.in](mailto:contact@gvtechnolab.in) or [gvgohil232@gmail.com](mailto:gvgohil232@gmail.com) 

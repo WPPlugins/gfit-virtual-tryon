@@ -60,11 +60,11 @@ Customizing GFit Virtual Tryon to match your website's branding and design is ea
 
 ## Frequently Asked Questions
 
-Visit our [FAQ page](https://gvirtualtryon.gvtechnolab.in/faq) to find answers to common questions and troubleshoot issues.
+Visit our [FAQ page](https://gvtechnolab.in/gfit-virtual-tryon) to find answers to common questions and troubleshoot issues.
 
 ## Support
 
-If you encounter any issues or need assistance with the GFit Virtual Tryon Plugin, please reach out to our dedicated support team at [contact@gvtechnolab.in](mailto:contact@gvtechnolab.in) or visit our [support page](https://gvirtualtryon.gvtechnolab.in/support).
+If you encounter any issues or need assistance with the GFit Virtual Tryon Plugin, please reach out to our dedicated support team at [contact@gvtechnolab.in](mailto:contact@gvtechnolab.in) or visit our [support page](https://gvtechnolab.in/gfit-virtual-tryon).
 
 If you require assistance with customizations or wish to hire a developer, 
 please feel free to contact me via email at [contact@gvtechnolab.in](mailto:contact@gvtechnolab.in) or [gvgohil232@gmail.com](mailto:gvgohil232@gmail.com) 

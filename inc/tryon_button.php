@@ -21,11 +21,11 @@ function gvtryon_popup_callback_primary()
 			<div id="gvtryon_modal_inner">
 				<div id="container" class="gvtryon_content_wrap">
 					<div class="gvtryon_header">
-						<button type="button" id="gvtryon_close_button">&times;</button>
-						<h3>
-							<?php echo esc_html(__('GFit Virtual TryOn', 'gfit-virtual-tryon')); ?>
-						</h3>
-						<span></span>
+						<div class="gvtryon_header_title_wrap">
+							<span class="gvtryon_live_dot"></span>
+							<h3><?php echo esc_html(__('GFit Virtual TryOn', 'gfit-virtual-tryon')); ?></h3>
+						</div>
+						<button type="button" id="gvtryon_close_button" aria-label="<?php echo esc_attr__('Close Try-On', 'gfit-virtual-tryon'); ?>">&times;</button>
 					</div>
 					<div class="framelist">
 						<ul>
@@ -35,6 +35,7 @@ function gvtryon_popup_callback_primary()
 										<?php echo esc_html(get_the_title($post->ID)); ?>
 									</h5>
 									<img id="frameimage"
+										crossorigin="anonymous"
 										data-gvtryon_standard_face_width="<?php echo esc_html($gvtryon_standard_face_width); ?>"
 										data-width="<?php echo esc_html($gvtryon_frame_width); ?>" src="<?php echo esc_url($url); ?>"
 										data-diffY="<?php echo esc_html($gvtryon_diffY); ?>" alt="" />
